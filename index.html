@@ -3,177 +3,383 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mehmet Yılmaz</title>
+    <title>Mehmet Yılmaz | Software Developer & Esports Coach</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="assets/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        .menu-toggle {
-            cursor: pointer;
-            display: none;
-        }
-
-        .nav-menu {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-menu ul {
-            list-style: none;
-            display: flex;
-            gap: 20px;
-        }
-
-        .nav-menu .social-links {
-            margin-left: 30px; /* İletişim ile logolar arası boşluk */
-        }
-
-        @media (max-width: 768px) {
-            .menu-toggle {
-                display: block;
-            }
-
-            .nav-menu {
-                display: none;
-                flex-direction: column;
-                background-color: var(--secondary-color);
-                position: absolute;
-                top: 60px;
-                right: 0;
-                width: 100%;
-                padding: 25px;
-                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
-            }
-
-            .nav-menu.active {
-                display: flex;
-            }
-
-            .nav-menu ul {
-                flex-direction: column;
-                gap: 15px;
-                text-align: center;
-            }
-
-            .social-links {
-                display: flex;
-                justify-content: center;
-                gap: 15px;
-                margin-top: 20px; /* Artırılan boşluk */
-            }
-        }
-
-        .iletisim-bilgileri {
-            margin-bottom: 20px; /* İletişim ile logolar arası boşluk */
-        }
-    </style>
 </head>
 <body>
-    <header>
-        <div class="menu-toggle">
-            <i class="fas fa-bars"></i>
-        </div>
-        <nav class="nav-menu">
-            <ul>
-                <li><a href="#anasayfa">Ana Sayfa</a></li>
-                <li><a href="#hakkimda">Hakkımda</a></li>
-                <li><a href="#projeler">Projeler</a></li>
-                <li><a href="#iletisim">İletişim</a></li>
-                <li><a href="assets/CV.pdf" target="_blank" class="cv-button"><i class="fas fa-file-download"></i> CV İndir</a></li>
-            </ul>
-            <div class="social-links">
-                <a href="https://github.com/F4LD3X" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/mehmet-yilmazz-/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://bionluk.com/10mehmetyilmaz" target="_blank" title="Bionluk">
-                    <img src="assets/photos/bionluk-logo.jpg" alt="Bionluk" style="height:20px; vertical-align:middle;">
-                </a>
+    <!-- Arka Plan Glow Efektleri -->
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+
+    <!-- Üst Menü (Glassmorphism) -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#anasayfa" class="logo">
+                F4LD3X<span class="accent-dot">.</span>DEV
+            </a>
+
+            <div class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç">
+                <i class="fas fa-bars"></i>
             </div>
-        </nav>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#anasayfa" class="nav-link">Ana Sayfa</a></li>
+                    <li><a href="#hakkimda" class="nav-link">Hakkımda</a></li>
+                    <li><a href="#projeler" class="nav-link">Projeler</a></li>
+                    <li><a href="#espor" class="nav-link">Espor Kariyeri</a></li>
+                    <li><a href="#iletisim" class="nav-link">İletişim</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <div class="social-links">
+                        <a href="https://github.com/F4LD3X" target="_blank" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/mehmet-yilmazz-/" target="_blank" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://bionluk.com/10mehmetyilmaz" target="_blank" title="Bionluk" aria-label="Bionluk">
+                            <img src="assets/photos/bionluk-logo.jpg" alt="Bionluk">
+                        </a>
+                    </div>
+                    <a href="assets/Mehmet_Yilmaz_CV.pdf" target="_blank" class="btn-cv-nav">
+                        <i class="fas fa-file-arrow-down"></i> CV İndir
+                    </a>
+                </div>
+            </nav>
+        </div>
     </header>
 
     <main>
+        <!-- HERO BÖLÜMÜ -->
         <section id="anasayfa" class="hero">
-            <img src="assets/photos/profile-photo.jpg" alt="Mehmet Yılmaz" class="profile-photo">
-            <h1>Hoş Geldiniz</h1>
-            <h2 class="subtitle">Mehmet Yılmaz</h2>
-            <p>Bilgisayar Mühendisliği Öğrencisi</p>
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <div class="status-badge">
+                        <span class="pulse-dot"></span> Çukurova Üniversitesi • Bilgisayar Mühendisliği
+                    </div>
+                    <h1>Merhaba, Ben <br><span class="highlight-text">Mehmet Yılmaz</span></h1>
+                    <p class="hero-desc">
+                        Full-stack web uygulamaları, veri analitiği araçları geliştiren bir <strong>Bilgisayar Mühendisliği</strong> öğrencisi ve profesyonel <strong>Valorant Analist & Koçuyum</strong>.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projeler" class="btn-primary">
+                            Projelerimi İncele <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="assets/Mehmet_Yilmaz_CV.pdf" download="Mehmet_Yilmaz_CV.pdf" class="btn-secondary">
+                            <i class="fas fa-download"></i> Özgeçmiş (PDF)
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal delay-1">
+                    <div class="photo-frame">
+                        <img src="assets/photos/profile-photo.jpg" alt="Mehmet Yılmaz" class="profile-photo">
+                        <div class="floating-card card-top">
+                            <i class="fas fa-code"></i>
+                            <div>
+                                <strong>Python & Web</strong>
+                                <span>FastAPI • JS • Playwright</span>
+                            </div>
+                        </div>
+                        <div class="floating-card card-bottom">
+                            <i class="fas fa-crosshairs"></i>
+                            <div>
+                                <strong>Esports Coach</strong>
+                                <span>S2G • Royal FOXES • Zyne</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section id="hakkimda">
-            <h2>Hakkımda</h2>
-            <div class="hakkimda-content">
-                <p>Merhaba!</p>
-                <p>Ben Mehmet, yazılım geliştirme yolculuğuna tutku ile başlamış bir bilgisayar mühendisiyim. C, Python, Arduino , Yolov8 ve ROS2 konularında kendimi geliştirme sürecindeyim. Yeni teknolojiler öğrenmek ve bunları gerçek hayatta uygulamak, beni heyecanlandıran en büyük motivasyon kaynaklarımdan biri.</p>
-                <p>B2 seviyesindeki İngilizce bilgilerim sayesinde profesyonel düzeyde iletişim kurabiliyorum. Analitik düşünme becerilerim ve problem çözme tutkumla, yaratıcı projelere katkı sağlayarak fark yaratmayı hedefliyorum.</p>
-                <p>Eğer iş birliği yapmak veya fikir paylaşmak isterseniz, her zaman iletişime geçebilirsiniz!</p>
-            </div>
-            <div style="text-align: center; margin-top: 20px;">
-                <a href="assets/CV.pdf" download="Mehmet_Yilmaz_CV.pdf" class="btn-cv">
-                <i class="fas fa-download"></i> Özgeçmişimi İndir (PDF)
-                </a>
+        <!-- HAKKIMDA & YETKİNLİKLER -->
+        <section id="hakkimda" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">01 // PROFİL</span>
+                    <h2>Hakkımda & Teknoloji Yığını</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text card-surface reveal">
+                        <p>
+                            Çukurova Üniversitesi Bilgisayar Mühendisliği bölümünde eğitimime devam ederken; backend sistemleri, veri kazıma (web scraping) ve modern web arayüzleri üzerine odaklanıyorum.
+                        </p>
+                        <p>
+                            Yazılım mühendisliği disiplinini rekabetçi espor dünyasındaki analitik tecrübemle birleştiriyorum. Gerek maç telemetrisi ayrıştıran Python araçları gerekse canlı API entegrasyonlu web platformları geliştirerek somut problemlere hızlı çözümler üretiyorum.
+                        </p>
+                        <p>
+                            Ayrıca <strong>Çukurova Üniversitesi Espor Kulübü (ÇÜEST)</strong> ve <strong>HSD Çukurova</strong> bünyesinde kampüs içi teknoloji ve espor etkinliklerinin organizasyonunda aktif rol alıyorum.
+                        </p>
+                    </div>
+
+                    <div class="skills-box card-surface reveal delay-1">
+                        <h3>Teknik Yetkinlikler</h3>
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>C / C++</span>
+                            <span>FastAPI & Flask</span>
+                            <span>JavaScript (ES6+)</span>
+                            <span>HTML5 & CSS3</span>
+                            <span>Playwright</span>
+                            <span>REST & FACEIT API</span>
+                            <span>Git & GitHub</span>
+                            <span>Arduino & ROS2</span>
+                            <span>YOLOv8</span>
+                        </div>
+                        <div class="lang-info">
+                            <i class="fas fa-globe"></i>
+                            <span>İngilizce — <strong>B2 (Profesyonel Çalışma Yetkinliği)</strong></span>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <section id="projeler">
-            <h2>Projelerim</h2>
-            <div class="proje-container">
-                <div class="proje">
-                    <h3>Formula Takımı Yazılım Projesi</h3>
-                    <p>Yaklaşık 1 yıl 1.5 Adana Formula takımının yazılım ekibinde, araç kontrol sistemleri ve veri analizi üzerine çalışmalar yaptım. Aynı zamanda Yolov8 kullanarak görüntü işleme üzerine çalışmalar ve ROS2 kullanarak Robot Operating System üzerine çalışmalar geliştirdim. Bu süreçte yazılımın ve proje oluşturmanın temel ve teknik bilgilerini edindim.</p>
+        <!-- PROJELER -->
+        <section id="projeler" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">02 // YAZILIM</span>
+                    <h2>Öne Çıkan Projelerim</h2>
                 </div>
-                <div class="proje">
-                    <h3>E-spor Başarıları</h3>
-                    <p>2020-2024 yılları arasında Mersin E-spor bünyesinde Valorant ve Zula takımlarının menajerliğini yürüttüm. Bu süreçte takım yönetimi, oyuncu gelişimi ve turnuva organizasyonu konularında deneyim kazandım.</p>
-                    <p>Bu süreçten sonra 2025 Haziran itibariyle Valorant Espor sektörüne bir koç olarak geri döndüm. Team Venture, Team Losda gibi kulüplerde koçluk yaptım. Şu anda da koçluğa devam ediyorum.</p>
-                </div>
-                <div class="proje">
-                    <h3>Kişisel Projeler</h3>
-                    <p>GitHub profilimde yer alan çeşitli yazılım projeleri ve denemeleri yapıyorum. Aynı zamanda bionluk'da web siteleri yapıyorum.</p>
+
+                <div class="projects-grid">
+                    <!-- Proje 1 -->
+                    <article class="project-card reveal">
+                        <div class="project-top">
+                            <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+                            <span class="project-year">2026</span>
+                        </div>
+                        <h3>Fanalyzer — Valorant Match Telemetry</h3>
+                        <p>
+                            Valorant maç JSON verilerini ayrıştırarak oyuncu performans metriklerini, saldırı/savunma (Attack/Defense) side split istatistiklerini ve clutch kazanma oranlarını çıkaran Python tabanlı analiz aracı.
+                        </p>
+                        <div class="tech-list">
+                            <span>Python</span>
+                            <span>JSON Parsing</span>
+                            <span>Esports Analytics</span>
+                        </div>
+                    </article>
+
+                    <!-- Proje 2 -->
+                    <article class="project-card reveal delay-1">
+                        <div class="project-top">
+                            <div class="project-icon"><i class="fas fa-globe"></i></div>
+                            <span class="project-year">2026</span>
+                        </div>
+                        <h3>Royal FOXES Esports (royalfoxes.gg)</h3>
+                        <p>
+                            Royal FOXES Esports kulübü için geliştirilen resmi web platformu. FACEIT API entegrasyonu ile CS2 kadrolarını, canlı maç skorlarını ve fikstür verilerini dinamik olarak sunar.
+                        </p>
+                        <div class="tech-list">
+                            <span>HTML/CSS/JS</span>
+                            <span>FACEIT API</span>
+                            <span>Cloudflare Workers</span>
+                        </div>
+                    </article>
+
+                    <!-- Proje 3 -->
+                    <article class="project-card reveal delay-2">
+                        <div class="project-top">
+                            <div class="project-icon"><i class="fas fa-tags"></i></div>
+                            <span class="project-year">2026</span>
+                        </div>
+                        <h3>Kozmetik Fiyat Karşılaştırma Motoru</h3>
+                        <p>
+                            Gratis, Watsons, Rossmann ve Sephora platformlarından eşzamanlı ürün fiyatı toplayan ve kullanıcıya en uygun seçeneği sunan otomatik veri kazıma ve karşılaştırma web uygulaması.
+                        </p>
+                        <div class="tech-list">
+                            <span>Python</span>
+                            <span>Playwright</span>
+                            <span>Web Scraping</span>
+                        </div>
+                    </article>
+
+                    <!-- Proje 4 -->
+                    <article class="project-card reveal">
+                        <div class="project-top">
+                            <div class="project-icon"><i class="fas fa-microchip"></i></div>
+                            <span class="project-year">2026</span>
+                        </div>
+                        <h3>Computer Acquisition System</h3>
+                        <p>
+                            Mühendislik Tasarımı dersi kapsamında geliştirilen veri toplama sistemi projesinde FastAPI ve Jinja2 şablonları kullanılarak tasarlanan modüler ön yüz ve kullanıcı arayüzü katmanı.
+                        </p>
+                        <div class="tech-list">
+                            <span>FastAPI</span>
+                            <span>Jinja2</span>
+                            <span>UI Architecture</span>
+                        </div>
+                    </article>
+
+                    <!-- Proje 5 -->
+                    <article class="project-card reveal delay-1">
+                        <div class="project-top">
+                            <div class="project-icon"><i class="fas fa-car"></i></div>
+                            <span class="project-year">2024 - 2025</span>
+                        </div>
+                        <h3>1.5 Adana Formula — Otonom & Telemetri</h3>
+                        <p>
+                            Üniversite Formula SAE takımının yazılım ekibinde araç kontrol sistemleri, veri analizi, YOLOv8 ile görüntü işleme ve ROS2 tabanlı robotik sistemler üzerine geliştirilen yazılımlar.
+                        </p>
+                        <div class="tech-list">
+                            <span>ROS2</span>
+                            <span>YOLOv8</span>
+                            <span>C++ / Python</span>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <section id="iletisim">
-            <h2>İletişim</h2>
-            <div class="iletisim-bilgileri">
-                <p><i class="fas fa-envelope"></i> mehmetyilmz16@gmail.com</p>
+        <!-- ESPOR KARİYERİ -->
+        <section id="espor" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">03 // ESPOR & LİDERLİK</span>
+                    <h2>Espor Koçluk & Yönetim Geçmişi</h2>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card-surface">
+                            <div class="timeline-header">
+                                <h3>Zyne Esports — Valorant Koçu</h3>
+                                <span class="timeline-date">Ekim 2026 – Aralık 2026</span>
+                            </div>
+                            <p>Takım içi taktiksel kurgu, ajan kompozisyonu optimizasyonu ve resmi turnuva hazırlık süreçlerinin yönetimi.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card-surface">
+                            <div class="timeline-header">
+                                <h3>Royal FOXES Esports Operasyon Menajeri</h3>
+                                <span class="timeline-date">Ağustos 2026 – </span>
+                            </div>
+                            <p>Espor kadrolarının planlama süreçlerinin yürütülmesi, Fırsatların değerlendirimlesi ve organizasyonun web altyapısının teknik koordinasyonu.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card-surface">
+                            <div class="timeline-header">
+                                <h3>Royal FOXES Esports Ana Koç </h3>
+                                <span class="timeline-date">Mayıs 2026 – Eylül 2026</span>
+                            </div>
+                            <p>Valorant Kadro Planlaması, Veri analistliği, Oyuncu yönetimi, Makro strateji hazırlama ve oyuncu mikro gelişimi.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card-surface">
+                            <div class="timeline-header">
+                                <h3>S2G Esports — Analist Koç</h3>
+                                <span class="timeline-date">Ocak 2026 – Nisan 2026</span>
+                            </div>
+                            <p>Rakip analizi, harita bazlı makro strateji geliştirme ve veri odaklı maç sonu değerlendirme raporlamaları.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card-surface">
+                            <div class="timeline-header">
+                                <h3>ÇÜEST — Yönetim & Turnuva Organizasyonu</h3>
+                                <span class="timeline-date">2020 – 2026</span>
+                            </div>
+                            <p>Çukurova Üniversitesi Espor Kulübü etkinlik koordinasyonları, watch party organizasyonları ve 2023–2026 yılları arasında kulüp menajerliği.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- İLETİŞİM -->
+        <section id="iletisim" class="section">
+            <div class="container">
+                <div class="contact-box reveal">
+                    <span class="section-tag">04 // İLETİŞİM</span>
+                    <h2>Birlikte Çalışalım</h2>
+                    <p>Yazılım projeleri, web geliştirme talepleri veya espor analitiği üzerine iş birlikleri için bana doğrudan ulaşabilirsiniz.</p>
+                    <a href="mailto:mehmetyilmz16@gmail.com" class="email-pill">
+                        <i class="fas fa-envelope"></i> mehmetyilmz16@gmail.com
+                    </a>
+                </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <div class="social-links">
-            <a href="https://github.com/F4LD3X" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/mehmet-yilmazz-/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-            <a href="https://bionluk.com/10mehmetyilmaz" target="_blank" title="Bionluk">
-                <img src="assets/photos/bionluk-logo.jpg" alt="Bionluk" style="height:20px; vertical-align:middle;">
-            </a>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <strong>MEHMET F4LD3X YILMAZ</strong>
+                <span>© 2026 Tüm hakları saklıdır.</span>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/F4LD3X" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/mehmet-yilmazz-/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://bionluk.com/10mehmetyilmaz" target="_blank" title="Bionluk">
+                    <img src="assets/photos/bionluk-logo.jpg" alt="Bionluk">
+                </a>
+            </div>
         </div>
-        <p>&copy; 2024 Mehmet Yılmaz. Tüm hakları saklıdır.</p>
     </footer>
 
     <script>
-    const menuToggle = document.querySelector('.menu-toggle');
-    const navMenu = document.querySelector('.nav-menu');
+        // Mobil Menü Kontrolü
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
 
-    menuToggle.addEventListener('click', function() {
-        navMenu.classList.toggle('active');
-        document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
-    });
-
-    document.querySelectorAll('.nav-menu a').forEach(link => {
-        link.addEventListener('click', function() {
-            navMenu.classList.remove('active');
-            document.body.style.overflow = '';
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const icon = menuToggle.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
         });
-    });
 
-    document.addEventListener('click', function(event) {
-        if (!event.target.closest('.nav-menu') && !event.target.closest('.menu-toggle')) {
-            navMenu.classList.remove('active');
-            document.body.style.overflow = '';
-        }
-    });
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                const icon = menuToggle.querySelector('i');
+                icon.classList.add('fa-bars');
+                icon.classList.remove('fa-times');
+            });
+        });
+
+        // Header Scroll Efekti
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Scroll Reveal Animasyonları (Intersection Observer)
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.12,
+            rootMargin: '0px 0px -40px 0px'
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
     </script>
 </body>
 </html>
